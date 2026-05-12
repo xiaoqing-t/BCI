@@ -30,7 +30,7 @@ def check_data_leakage(subject_id):
     print(f"  平均余弦相似度: {mean_sim:.4f}")
     
     if max_sim > 0.99:
-        print("  ⚠️ 存在高度相似的样本，可能有数据泄露")
+        print("  存在高度相似的样本，可能有数据泄露")
     
     return False
 
